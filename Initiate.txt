@@ -1,0 +1,2 @@
+Initial Backend: C:\Users\abaka\documents\daycare-app\backend> python run.py
+initiate frontend:  C:\Users\abaka\documents\daycare-app\frontend> npm start
